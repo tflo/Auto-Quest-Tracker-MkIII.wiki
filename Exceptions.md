@@ -28,8 +28,11 @@ This is an account-wide setting.
 
 There are 3 kinds of special treatment:
 
-- Ignore the quest (as if AQT was disabled for that quest).
+- Ignore the quest.
+  - As if AQT was disabled for that quest.
 - Track the quest always and everywhere.
+  - If you manually untrack the quest, AQT will re-track it at the next zone change.
 - Never track the quest.
+  - If you manually track the quest, AQT will untrack it at the next zone change.
 
 
