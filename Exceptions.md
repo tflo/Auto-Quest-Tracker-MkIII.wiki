@@ -57,12 +57,12 @@ These modifiers are in addition to the Shift key, which is needed to trigger the
 
 #### Assign to quest ID(s) via slash command
 
-- [comes in later in v4]
+- [comes later in v4]
 
 
 #### Assign to quest type(s) or groups via slash command
 
-- [comes in later in v4]
+- [comes later in v4]
 
 ### Displaying a list of exceptions
 
@@ -78,11 +78,11 @@ See the table above.
 
 #### Remove from quest ID(s) via slash command
 
-- [comes in later in v4]
+- [comes later in v4]
 
 #### Remove from quest type(s) or groups via slash command
 
-- [comes in later in v4]
+- [comes later in v4]
 
 #### Mass-clearing exceptions [v4 beta]
 
