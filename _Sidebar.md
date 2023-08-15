@@ -6,4 +6,4 @@
 
 ## Usage
 
-### [Enabling & Disabling AQT](Enabling & Disabling AQT)
+### [Enabling & Disabling AQT](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Enabling-&-Disabling-AQT)
