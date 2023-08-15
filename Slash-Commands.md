@@ -25,3 +25,15 @@ Unlike as with other addons, a `/reload`, or a disconnect, or a short logout doe
 
 The purpose of the logout grace time (currently 20 minutes) is to allow you to switch to a different char (e.g. your AH char) without immediately killing your session on the previous char.
 </details>
+
+#### Current map instance
+
+Use `di` or `offi` to disable AQT until you leave the map instance. Map instances are usually separated by a loading screen.
+
+This can be used to disable AQT for example only in the current dungeon, or scenario, or continent. After the next loading screen (e.g. leaving the dungeon, or using a teleport/portal), AQT will auto-enable itself.
+
+#### Permanently
+
+Use `dp` or `offp` to disable AQT for good on the current char. With that, there is no auto-reenabling. You'll have to use `e` or `on` to enable AQT again.
+
+This is pretty close to unloading AQT entirely, an was the default disabling method in older versions of AQT.
