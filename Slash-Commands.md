@@ -12,6 +12,12 @@ Use `e` or `on` to enable AQT. This also doubles as a force-refresh of the quest
 
 ### Disabling
 
+Temporarily disabling AQT can be useful for example if you have a bunch of quests that you want to keep focused as you move back and forth between adjacent zones. You could also just re-track the quests manually (AQT allows this and keeps them tracked), but this can get tedious.
+
+It can also be useful if you simply have too many quests that technically belong to your zone, but you're not interested in at the moment.
+
+What happens when you disable AQT is that the two main events become unregistered, i.e. this is close to unloading the addon, but without the need to reload.
+
 #### Default (per session)
 
 Use `d` or `off`. This will disable AQT for the current session. AQT will auto-enable itself when you start a new session.
@@ -21,9 +27,10 @@ A new session begins when you login after having been logged out for 20 minutes 
 <details>
 <summary>Why we define a session differently</summary>
 
-Unlike as with other addons, a `/reload`, or a disconnect, or a short logout does not mark the end of a session. While technically a UI reload or a disconnect does start a new session, from a player's point of view it would be nonsense to treat those events as new sessions: If the player does an UI reload, he does so because he has not yet finished his session (otherwise he would just log out, right?). A disconnect also doesn't make sense as session end marker, simply because it doesn't happen intentionally.
+Unlike other addons, a `/reload', a disconnect or a short logout does not mark the end of a session. While – technically – a UI reload or disconnect does start a new session, from the player's point of view it would make no sense to treat these events as new sessions: When the player reloads the UI, they are doing so precisely because they have not yet finished their session (otherwise they would just log out, right?). A disconnect also makes no sense as a session end marker, simply because it doesn't happen on purpose.
 
-The purpose of the logout grace time (currently 20 minutes) is to allow you to switch to a different char (e.g. your AH char) without immediately killing your session on the previous char.
+The purpose of the logout grace period (currently 20 minutes) is to allow you to switch to a different char (e.g. your AH char) without immediately killing your session on the previous char.
+
 </details>
 
 #### Current map instance
@@ -43,7 +50,7 @@ This is pretty close to unloading AQT entirely, and was the default disabling me
 
 If you are new to AQT, you may wonder why there is a *Disable per Session* and a *Disable per Instance* instead of just a simple *Disable*.
 
-The point is to minimize the risk of forgetting to re-enable AQT. 
+The point is to minimize the risk of forgetting to re-enable AQT. Forgetting to re-enable AQT is not good because:
 
 Once you get used to playing with auto-quest tracking, you _will rely_ on seeing every zone-relevant quest from your quest log in the tracker; if you don't see a quest in the tracker, you'll assume that you don't have any open quests for that zone in your log. And… there's nothing more frustrating than realizing later that you've missed out on half of your quest log because the quests for that zone weren't auto-tracked!
 
