@@ -18,6 +18,6 @@ Use `d` or `off`. This will disable AQT for the current session. AQT will auto-e
 
 A new session begins when you login after having been logged out for 20 minutes or more. 
 
-Unlike as with other addons, a `/reload`, or a disconnect, or a short logout does not mark the end of a session. While technically a UI reload or a disconnect does start a new session, from a player's point of view it would be nonsense to treat those events as new sessions: If the player does an UI reload, he does so because he has not yet finished his session (otherwise he would just log out, right?). A disconnect also doesn't make sense as session end marker, simply because it doesn't happen intentionally.
+<small>Unlike as with other addons, a `/reload`, or a disconnect, or a short logout does not mark the end of a session. While technically a UI reload or a disconnect does start a new session, from a player's point of view it would be nonsense to treat those events as new sessions: If the player does an UI reload, he does so because he has not yet finished his session (otherwise he would just log out, right?). A disconnect also doesn't make sense as session end marker, simply because it doesn't happen intentionally.
 
-The purpose of the logout grace time (currently 20 minutes) is to allow you to switch to a different char (e.g. your AH char) without immediately killing your session on the previous char.
+The purpose of the logout grace time (currently 20 minutes) is to allow you to switch to a different char (e.g. your AH char) without immediately killing your session on the previous char.</small>
