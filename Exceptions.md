@@ -2,10 +2,10 @@ Exceptions have a somewhat similar purpose as disabling AQT: They help you handl
 
 The principal differences are: 
 
-|               | Duration                               | Scope        | Affects                                                |
+| Method        | Duration                               | Scope        | Affects                                                |
 |---------------|----------------------------------------|--------------|--------------------------------------------------------|
-| Disabling AQT | Session/instance (unless you use `dp`) | Per char     | All quests                                             |
-| Exceptions    | Permanent                              | Account-wide | Specific quests, specific quest groups, or quest types |
+| **Disabling AQT** | Session/instance (unless you use `dp`) | Per char     | All quests                                             |
+| **Exceptions**    | Permanent                              | Account-wide | Specific quests, specific quest groups, or quest types |
 
 
 
