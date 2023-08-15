@@ -15,4 +15,5 @@
 
 ## Miscellaneous
 
-### [Roadmap](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Roadmap)
+- [Roadmap](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Roadmap)
+- [Changelog](https://github.com/tflo/Auto-Quest-Tracker-MkIII/blob/master/changelog.md)
