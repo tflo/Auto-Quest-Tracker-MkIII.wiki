@@ -9,7 +9,7 @@ All input and feedback happens in the chat console:
 - Any information you request is printed to the chat console.
 - Automatic messages and confirmations are printed to the chat console.
 
-# Base Command
+## Base Command
 
 The base command to communicate with AQT is `/autoquesttracker` or, more convenient, `/aqt`. 
 
