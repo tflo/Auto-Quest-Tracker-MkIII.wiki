@@ -53,6 +53,6 @@ By holding down additional modifier keys while doing this, you can assign an exc
 | macOS   | Cmd-Option  | Option   | Cmd          | Ctrl             |
 | Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
 
-
+These modifiers are in addition to the Shift key, which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
 
 
