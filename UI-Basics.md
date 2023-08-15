@@ -14,4 +14,4 @@ All input and feedback happens in the chat console:
 The base command to communicate with AQT is `/autoquesttracker` or, more convenient, `/aqt`:
 
 - This command has to precede _every_ command that is listed in this wiki, separated by a space character. 
-- So, for example, when we say "use `e`" or "type `e`", than this actually means "use `/aqt e`".
+- So, for example, when we say "use `e`" or "type `e`", then this actually means "use `/aqt e`".
