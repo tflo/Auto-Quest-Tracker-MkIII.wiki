@@ -8,4 +8,4 @@ All enabling and disabling happens on a per-char scope. If you disable AQT on ch
 
 ### Enabling
 
-Use `e` to enable AQT. This also doubles as a force-refresh, if necessary (as if you had entered a new zone).
+Use `e` or `on` to enable AQT. This also doubles as a force-refresh, if necessary (as if you had entered a new zone).
