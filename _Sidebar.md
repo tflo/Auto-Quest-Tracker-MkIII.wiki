@@ -10,3 +10,5 @@
 ### [UI Basics](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/UI-Basics)
 
 ### [Enabling & Disabling AQT](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Enabling-&-Disabling-AQT)
+
+### [Exceptions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Exceptions)
