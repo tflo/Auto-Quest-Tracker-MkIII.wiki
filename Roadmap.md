@@ -2,7 +2,7 @@ Unsorted things that are planned or in work:
 
 ### In work or next:
 
-- [ ] Add quest frequency (daily, weekly) to quest list (`q`)
+- [x] Add quest frequency (daily, weekly) to quest list (`q`)
 - [ ] Add version info to help text
 
 ### Near future:
