@@ -37,7 +37,7 @@ There are 3 kinds of special treatment:
 - Never track the quest.
   - If you manually track the quest, AQT will untrack it at the next zone change.
 
-### Assigning exceptions
+### Ways to assign exceptions
 
 #### Modifier keys [v4 beta]
 
@@ -55,4 +55,40 @@ By holding down additional modifier keys while doing this, you can assign an exc
 
 These modifiers are in addition to the Shift key, which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
 
+#### Assign to quest ID(s) via slash command
+
+- [comes in later in v4]
+
+
+#### Assign to quest type(s) or groups via slash command
+
+- [comes in later in v4]
+
+### Displaying a list of exceptions
+
+You can print a list of all assigned exceptions with `x`.
+
+This will show you the quest titles, quest IDs, and the kind of exception.
+
+### Removing exceptions
+
+#### Modifier keys [v4 beta]
+
+See the table above.
+
+#### Remove from quest ID(s) via slash command
+
+- [comes in later in v4]
+
+#### Remove from quest type(s) or groups via slash command
+
+- [comes in later in v4]
+
+#### Mass-clearing exceptions [v4 beta]
+
+Use these commands to mass-clear assigned exceptions:
+
+- `exceptionsclearid` or `xcleari` removes all exceptions assigned to quest IDs.
+- `exceptionscleartype` or `xcleart` removes all exceptions assigned to quest types.
+- `exceptionsclearall` or `xclearall` removes all exceptions.
 
