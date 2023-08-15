@@ -41,7 +41,7 @@ There are 3 kinds of special treatment:
 
 #### Modifier keys [v4 beta]
 
-AQT hooks into the functions that are called when you…
+AQT hooks into the function that is called when you…
 
 - Shift-click a quest in the quest log (track or untrack quest)
 - Shift-click a quest in the quest tracker (untrack quest)
