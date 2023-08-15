@@ -9,8 +9,9 @@ All input and feedback happens in the chat console:
 - Any information you request is printed to the chat console.
 - Automatic messages and confirmations are printed to the chat console.
 
-## Base Command
+## Base Command for Everything: `/aqt`
 
-The base command to communicate with AQT is `/autoquesttracker` or, more convenient, `/aqt`. 
+The base command to communicate with AQT is `/autoquesttracker` or, more convenient, `/aqt`:
 
-This command has to precede _every_ command that is listed in this wiki, separated by a space character. So, for example, when we say "use `e`" or "type `e`", than this actually means "use `/aqt e`".
+- This command has to precede _every_ command that is listed in this wiki, separated by a space character. 
+- So, for example, when we say "use `e`" or "type `e`", than this actually means "use `/aqt e`".
