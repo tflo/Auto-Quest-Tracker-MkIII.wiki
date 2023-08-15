@@ -1,6 +1,6 @@
 # Your chat console is your UI
 
-AQT has no "graphical" user interface and is not using AceGUI.
+AQT has no "graphical" user interface and does not use AceGUI.
 
 All input and feedback happens in the chat console:
 
