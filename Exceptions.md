@@ -26,6 +26,8 @@ This is an account-wide setting.
 
 ## Exception system in v4 (upcoming)
 
+### Kinds of exceptions [v4 beta]
+
 There are 3 kinds of special treatment:
 
 - Ignore the quest.
@@ -34,5 +36,23 @@ There are 3 kinds of special treatment:
   - If you manually untrack the quest, AQT will re-track it at the next zone change.
 - Never track the quest.
   - If you manually track the quest, AQT will untrack it at the next zone change.
+
+### Assigning exceptions
+
+#### Modifier keys [v4 beta]
+
+AQT hooks into the functions that are called when you…
+
+- Shift-click a quest in the quest log (track or untrack quest)
+- Shift-click a quest in the quest tracker (untrack quest)
+
+By holding down additional modifier keys while doing this, you can assign an exception to the clicked quest:
+
+| OS      | Never track | Ignore   | Always tarck | Remove exception |
+|---------|-------------|----------|--------------|------------------|
+| macOS   | Cmd-Option  | Option   | Cmd          | Ctrl             |
+| Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
+
+
 
 
