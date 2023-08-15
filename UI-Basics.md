@@ -1,3 +1,5 @@
+# Your chat console is your UI
+
 AQT has no "graphical" user interface and is not using AceGUI.
 
 All input and feedback happens in the chat console:
@@ -6,6 +8,8 @@ All input and feedback happens in the chat console:
 - There is basic in-game help available via `/aqt h`.
 - Any information you request is printed to the chat console.
 - Automatic messages and confirmations are printed to the chat console.
+
+# Base Command
 
 The base command to communicate with AQT is `/autoquesttracker` or, more convenient, `/aqt`. 
 
