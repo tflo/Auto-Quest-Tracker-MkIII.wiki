@@ -1,4 +1,4 @@
-# Your Chat Console is your UI
+## Your Chat Console is your UI
 
 AQT has no "graphical" user interface and does not use AceGUI.
 
