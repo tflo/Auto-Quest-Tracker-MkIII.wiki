@@ -17,4 +17,5 @@
 
 - [Roadmap](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Roadmap)
 - [Changelog (stable)](https://github.com/tflo/Auto-Quest-Tracker-MkIII/blob/master/changelog.md)
+- [Changelog (beta)](https://github.com/tflo/Auto-Quest-Tracker-MkIII/blob/beta/changelog.md)
 - [Readme (stable)](https://github.com/tflo/Auto-Quest-Tracker-MkIII/blob/master/readme.md)
