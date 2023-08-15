@@ -1,10 +1,12 @@
 All enabling and disabling happens on a per-char scope. If you disable AQT on char A, it will not affect AQT on char B.
 
-### Enabling
+## Enabling
 
 Use `e` or `on` to enable AQT. This also doubles as a force-refresh of the quest tracker, if necessary (as if you had entered a new zone).
 
-### Disabling
+Alternatively, you can right-click AQT's addon compartment button. (This works as toggle between Enable and Session-Disable.)
+
+## Disabling
 
 Temporarily disabling AQT can be useful for example if you have a bunch of quests that you want to keep focused as you move back and forth between adjacent zones. You could also just re-track the quests manually (AQT allows this and keeps them tracked), but this can get tedious.
 
@@ -12,9 +14,9 @@ It can also be useful if you simply have too many quests that technically belong
 
 What happens when you disable AQT is that the two main events become unregistered, i.e. this is close to unloading the addon, but without the need to reload.
 
-#### Default (per session)
+### Default (per session)
 
-Use `d` or `off`. This will disable AQT for the current session. AQT will auto-enable itself when you start a new session.
+Use `d` or `off`. This will disable AQT for the current session. AQT will auto-enable itself when you start a new session. Alternatively, you can right-click AQT's addon compartment button. (This works as toggle between Enable and Session-Disable.)
 
 A new session begins when you login after having been logged out for 20 minutes or more (not with an UI reload or a disconnect).
 
@@ -27,13 +29,13 @@ The purpose of the logout grace period (currently 20 minutes) is to allow you to
 
 </details>
 
-#### Current map instance
+### Current map instance
 
 Use `di` or `offi` to disable AQT until you leave the map instance. Map instances are usually separated by a loading screen.
 
 This can be used to disable AQT for example only in the current dungeon, or scenario, or continent. After the next loading screen (e.g. leaving the dungeon, or using a teleport/portal), AQT will auto-enable itself.
 
-#### Permanently
+### Permanently
 
 Use `dp` or `offp` to disable AQT for good on the current char. With that, there is no auto-reenabling. You'll have to use `e` or `on` to enable AQT again.
 
