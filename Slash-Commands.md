@@ -36,4 +36,17 @@ This can be used to disable AQT for example only in the current dungeon, or scen
 
 Use `dp` or `offp` to disable AQT for good on the current char. With that, there is no auto-reenabling. You'll have to use `e` or `on` to enable AQT again.
 
-This is pretty close to unloading AQT entirely, an was the default disabling method in older versions of AQT.
+This is pretty close to unloading AQT entirely, and was the default disabling method in older versions of AQT.
+
+<details>
+<summary>Why do we have so many different disabling methods?</summary>
+
+If you are new to AQT, you may wonder why there is a *Disable per Session* and a *Disable per Instance* instead of just a simple *Disable*.
+
+The point is to minimize the risk of forgetting to re-enable AQT. 
+
+Once you get used to playing with auto-quest tracking, you _will rely_ on seeing every zone-relevant quest from your quest log in the tracker; if you don't see a quest in the tracker, you'll assume that you don't have any open quests for that zone in your log. And… there's nothing more frustrating than realizing later that you've missed out on half of your quest log because the quests for that zone weren't auto-tracked!
+
+Basically, we are providing two types of "snooze" buttons, instead of just one "alarm off" button.
+</details>
+
