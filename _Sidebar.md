@@ -1,14 +1,18 @@
 # Table of Contents
 
-- [Home](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki)
-
-- [General & Basic Functionality](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/General-&-Basic-Functionality)
+- [Startpage](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki)
+- [General Info & Basic Functionality](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/General-&-Basic-Functionality)
 
 ## Usage
 
 - [UI Basics](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/UI-Basics)
 - [Enabling & Disabling AQT](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Enabling-&-Disabling-AQT)
 - [Exceptions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Exceptions)
+
+## Extras
+
+- [Quest List]()
+- [Mini API]()
 
 ## Miscellaneous
 
