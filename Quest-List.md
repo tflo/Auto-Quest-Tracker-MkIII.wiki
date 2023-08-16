@@ -31,3 +31,8 @@ The currently provided info (subject to change):
 - accountQuest
 
 To save space, a property is only shown if it evaluates to true (or in some cases to not nil or not zero). For example, the quest type is only shown if it is not `0`, since `0` corresponds to "normal" or "uncategorized", which is not very interesting.
+
+Example:
+
+<img width="541" alt="WoWScrnShot_081623_054608 copy" src="https://github.com/tflo/Auto-Quest-Tracker-MkIII/assets/1410282/6dbbd366-370c-45d2-ab37-507423d7ba8a">
+
