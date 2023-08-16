@@ -15,3 +15,17 @@ The base command to communicate with AQT is `/autoquesttracker` or, more conveni
 
 - This command has to precede _every_ command that is listed in this wiki, separated by a space character. 
 - So, for example, when we say "use `e`" or "type `e`", then this actually means "use `/aqt e`".
+
+## Other generic commands
+
+### `loadingmessage`
+
+Toggles the printing of a message after login/reload. This is not a nonsense message like the usual "Hello, addon has been successfully loaded", but it contains useful information:
+
+- If AQT is enabled, or disabled for the session, disabled for the instance, or permanently disabled.
+- If there are Exceptions active that prevent quests from being auto-tracked.[^1]
+
+
+
+[^1]: Currently, it shows only if instance quests are ignored, as the new Exceptions system in v4 is not yet completely implemented.
+
