@@ -11,7 +11,7 @@
 
 ## Extras
 
-- [Quest List]()
+- [Quest List](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Quest-List)
 - [Mini API](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Mini-API)
 
 ## Miscellaneous
