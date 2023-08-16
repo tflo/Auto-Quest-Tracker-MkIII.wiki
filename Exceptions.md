@@ -66,7 +66,7 @@ These modifiers are in addition to the Shift key, which is needed to trigger the
   - quests of a specific type (e.g. Pet Battle quests (type 102) or Dungeon quests (type 81)
   - to a group of quest IDs that are variants of the "same" quest (e.g. "Aiding the Accord")
 
-- As this is not yet implemented, the legacy method from AQT v2 that allows to ignore all Instance (i.e. Dungeon & Raid) quests is still active (use `/aqt in` to toggle).
+- As this is not yet implemented, the legacy method from AQT v3 that allows to ignore all Instance (i.e. Dungeon & Raid) quests is still active (use `/aqt in` to toggle).
 
 ### Displaying a list of exceptions
 
