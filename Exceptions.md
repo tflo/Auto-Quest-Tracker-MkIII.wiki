@@ -62,8 +62,7 @@ These modifiers are in addition to the Shift key, which is needed to trigger the
 
 #### Assign to quest type(s) or groups via slash command
 
-- [comes later in v4]
-- This will allow you to assign an Exception to…
+- [comes later in v4] This will allow you to assign an Exception to…
   - quests of a specific type (e.g. Pet Battle quests (type 102) or Dungeon quests (type 81)
   - to a group of quest IDs that are variants of the "same" quest (e.g. "Aiding the Accord")
 
