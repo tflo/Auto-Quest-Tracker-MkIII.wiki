@@ -16,6 +16,8 @@ The base command to communicate with AQT is `/autoquesttracker` or, more conveni
 - This command has to precede _every_ command that is listed in this wiki, separated by a space character. 
 - So, for example, when we say "use `e`" or "type `e`", then this actually means "use `/aqt e`".
 
+If you type `/aqt` without any additional command, it prints a short status message.
+
 ## Other generic commands
 
 ### `loadingmessage`
