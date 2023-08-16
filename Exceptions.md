@@ -71,6 +71,8 @@ You can print a list of all assigned exceptions with `x`.
 This will show you the quest titles, quest IDs, and the kind of exception. You should see something like this (example):
 
 ```text
+/aqt x -->
+
 Auto Quest Tracker: List of quest exceptions:
 The Waking Shores Tour (72481): Ignored
 The Waking Shores Advanced Tour (72482): Ignored
