@@ -1,4 +1,4 @@
-Mainly used as a debugging tool (and as a resource to better understand Blizz's API), it can also provide useful information for the player.
+Mainly used as a debugging tool (and as a resource to better understand the quest log API), it can also provide useful information for the player.
 
 The quest list shows all quests currently in the quest log, including headers and hidden quests, along with detailed information for each quest. You can print the quest list with `/aqt q`.
 
