@@ -39,7 +39,7 @@ There are 3 kinds of special treatment:
 
 ### Ways to assign exceptions
 
-#### Modifier keys [v4 beta]
+#### Via modifier keys [v4 beta]
 
 AQT hooks into the function that is called when you…
 
@@ -83,7 +83,7 @@ Auto Quest Tracker: You have no quest type exceptions.
 
 ### Removing exceptions
 
-#### Modifier keys [v4 beta]
+#### Via modifier keys [v4 beta]
 
 See the table above.
 
