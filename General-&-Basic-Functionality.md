@@ -9,6 +9,8 @@ Quest checks are triggered by any of these events:
 - `ZONE_CHANGED`
 - `ZONE_CHANGED_NEW_AREA`
 
-To avoid congestion with other processes or addons responding to these events, AQT delays its checks by 3 seconds.
+To avoid congestion with other processes or addons responding to these events, AQT delays its checks by 3 seconds. AQT is also throttle-protected against multiple ZONE_CHANGED events in quick succession (this can happen when you are moving along a zone boundary, or due to server communication glitches). This means that you should never see a CPU usage spike or frame rate drop caused by AQT.
+
+When you're in combat, it doesn't do any checks at all.
 
 The addon works with most known quest trackers, like [Quester](https://www.curseforge.com/wow/addons/quester), [Kaliel's Tracker](https://www.curseforge.com/wow/addons/kaliels-tracker) and of course Blizz's built-in quest tracker. If using with Kaliel's Tracker, make sure to have Kaliel's Auto Zone feature disabled.
