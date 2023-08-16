@@ -17,7 +17,7 @@ Unsorted things that are planned or in work:
 ### Future:
 
 - [ ] Properly colorize the exceptions report
-- [ ] Add even more (useful) info to quest list (`q`)
+- [x] Add even more (useful) info to quest list (`q`)
 
 ### Someday:
 
