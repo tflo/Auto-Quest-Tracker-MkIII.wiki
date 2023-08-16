@@ -48,7 +48,7 @@ AQT hooks into the function that is called when you…
 
 By holding down additional modifier keys while doing this, you can assign an exception to the clicked quest:
 
-| OS      | Never track | Ignore   | Always tarck | Remove exception |
+| OS      | Never Track | Ignore   | Always Track | Remove Exception |
 |---------|-------------|----------|--------------|------------------|
 | macOS   | Cmd-Option  | Option   | Cmd          | Ctrl             |
 | Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
