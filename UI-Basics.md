@@ -20,12 +20,16 @@ The base command to communicate with AQT is `/autoquesttracker` or, more conveni
 
 ### `loadingmessage`
 
-Toggles the printing of a message after login/reload. This is not a nonsense message like the usual "Hello, addon has been successfully loaded", but it contains useful information:
+Toggles the printing of a message after login/reload. This is not a silly message like the usual "Hello, addon loaded successfully", but it contains useful information:
 
 - If AQT is enabled, or disabled for the session, disabled for the instance, or permanently disabled.
 - If there are Exceptions active that prevent quests from being auto-tracked.[^1]
 
+### `help` or `h`
 
+Prints the help text with all available commands. The new commands of v4 are not yet included.
+
+---
 
 [^1]: Currently, it shows only if instance quests are ignored, as the new Exceptions system in v4 is not yet completely implemented.
 
