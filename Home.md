@@ -9,4 +9,4 @@ This wiki is still work in progress:
 
 ### Note
 
-I'm currently evaluating whether to switch from the slash-command-based settings UI to a graphical Ace UI. See Roadmap for details on this.
+I'm currently evaluating whether to switch from the slash-command-based settings UI to a graphical Ace UI. See [Roadmap](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Roadmap) for details on this.
