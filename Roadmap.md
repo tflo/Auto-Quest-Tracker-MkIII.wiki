@@ -1,23 +1,33 @@
 Unsorted things that are planned or in work:
 
-### In work or next:
+### Done:
 
 - [x] Add quest frequency (daily, weekly) to quest list (`q`)
+- [x] Add even more (useful) info to quest list (`q`)
+
+### In work or next:
+
+- [ ] I'm currently evaluating whether to switch from the slash-command-based settings UI to a graphical Ace UI (with checkboxes and dropdown menus, etc.).
+  - Adding Exclusions for quest ID groups and quest types will lead to a significant increase in slash commands, which may be hard to remember for the user:
+    - E.g. `/aqt a ata` for 'always track quest IDs of the "Aiding the Accord" group'
+    - E.g. `/aqt i prof` for 'ignore quests of type "Profession" (267)'
+  - Basically, I don't like dependencies on the Ace stuff, but an AceGUI for such settings might be more convenient here.
+  - I would appreciate your feedback on this!
 - [ ] Add version info to help text
 
 ### Near future:
 
 - [ ] Add warnings to the loading message and status report, if there are any quests set to _Ignore_ or _Never Track_
-- [ ] Overhaul the slash command system
-- [ ] Quest ID exceptions via slash command
-- [ ] Quest type exceptions via slash command (Dungeon, Raid, Profession, PvP, Pet Battle)
-- [ ] Quest group exception presets (e.g. "AtA" group that contains all quest IDs of the "Aiding the Accord" weeklies)
-- [ ] Proper help text for all the new exceptions slash commands …sigh
+- [ ] If not switching to AceGUI, then add Exclusions via slash commands, which means:
+  - [ ] Overhaul the slash command system
+  - [ ] Quest ID exceptions via slash command
+  - [ ] Quest type exceptions via slash command (Dungeon, Raid, Profession, PvP, Pet Battle)
+  - [ ] Quest group exception presets (e.g. "AtA" group that contains all quest IDs of the "Aiding the Accord" weeklies)
+  - [ ] Proper help text for all the new exceptions slash commands …sigh
 
 ### Future:
 
 - [ ] Properly colorize the exceptions report
-- [x] Add even more (useful) info to quest list (`q`)
 
 ### Someday:
 
