@@ -12,7 +12,7 @@ Unsorted things that are planned or in work:
     - E.g. `/aqt a ata` for 'always track quest IDs of the "Aiding the Accord" group'
     - E.g. `/aqt i prof` for 'ignore quests of type "Profession" (267)'
   - Basically, I don't like dependencies on the Ace stuff, but an AceGUI for such settings might be more convenient here.
-  - I would appreciate your feedback on this!
+  - I would appreciate your feedback on this! (You can use the [Discussions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/discussions).)
 - [ ] Add version info to help text
 
 ### Near future:
