@@ -20,8 +20,8 @@ Unsorted things that are planned or in work:
 - [ ] Add warnings to the loading message and status report, if there are any quests set to _Ignore_ or _Never Track_
 - [ ] If not switching to AceGUI, then add Exclusions via slash commands, which means:
   - [ ] Overhaul the slash command system
-  - [ ] Quest ID exceptions via slash command
-  - [ ] Quest type exceptions via slash command (Dungeon, Raid, Profession, PvP, Pet Battle)
+  - [x] Quest ID exceptions via slash command
+  - [x] Quest type exceptions via slash command (Dungeon, Raid, Profession, PvP, Pet Battle)
   - [ ] Quest group exception presets (e.g. "AtA" group that contains all quest IDs of the "Aiding the Accord" weeklies)
   - [ ] Proper help text for all the new exceptions slash commands …sigh
 
