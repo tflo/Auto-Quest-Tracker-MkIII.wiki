@@ -105,6 +105,8 @@ Quest types are assigned by Blizzard. This can be a problem, as we know that the
 - `/aqt n dung` assigns the _Never Track_ Exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
 - `/aqt i dr` assigns the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
 
+Try to avoid assigning different kinds of Exception to the same quest! For example, if you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different Exception to a specific dungeon quest (e.g. via modifier-click), then AQT's behavior is undefined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
+
 ## Displaying a list of exceptions
 
 You can print a list of all assigned exceptions with `x`.
@@ -122,21 +124,17 @@ A Worthy Ally: Loamm Niffen (75665): Always tracked
 Auto Quest Tracker: You have no quest type exceptions.
 ```
 
-### Removing exceptions
+## Removing exceptions
 
-#### Via modifier keys [v4 beta]
+### Via modifier keys [v4.0]
 
-See the table above.
+See the [modifier keys table](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Exceptions#via-modifier-keys-v40) above.
 
-#### Remove from quest ID(s) via slash command
+### Via slash command [v4.1]
 
-- [comes later in v4]
+The command to remove an Exception is `r`. The syntax is the same as described above, e.g. `/aqt r dung`.
 
-#### Remove from quest type(s) or groups via slash command
-
-- [comes later in v4]
-
-#### Mass-clearing exceptions [v4 beta]
+### Mass-clearing Exceptions [v4.0]
 
 Use these commands to mass-clear assigned exceptions:
 
@@ -144,3 +142,4 @@ Use these commands to mass-clear assigned exceptions:
 - `exceptionscleartype` or `xcleart` removes all exceptions assigned to quest types.
 - `exceptionsclearall` or `xclearall` removes all exceptions.
 
+Example: `/aqt xcleart` wipes the table where the Exceptions assigned to quest types are stored.
