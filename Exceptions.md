@@ -60,7 +60,7 @@ By holding down additional modifier keys while doing this, you can assign an exc
 
 These modifiers are _in addition to the Shift key,_ which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
 
-Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, then it will be instantly removed due to the Shift key).
+Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, it will be instantly removed due to the Shift key).
 
 ### Assign via slash command [v4.1]
 
