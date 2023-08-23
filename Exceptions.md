@@ -62,14 +62,16 @@ The slash command has this syntax:
 
 `/aqt <command> <argument>`
 
-#### Available commands
+<command> is the kind of Exception you want to assign, <argument> is the target.
+
+#### Available commands (kinds of Exceptions)
 
 - `a`: Always track
 - `n`: Never track
 - `i`: Ignore
 - `r`: Remove Exception
 
-#### Allowed arguments
+#### Allowed arguments (targets)
 
 - A named _group of quest IDs._ [v4.1] This can be…
   - variants of the "same" quest (e.g. "Aiding the Accord", "Replenish the Reservoir")
