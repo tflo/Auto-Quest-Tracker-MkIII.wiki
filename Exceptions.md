@@ -62,7 +62,7 @@ The slash command has this syntax:
 
 `/aqt <command> <argument>`
 
-<command> is the kind of Exception you want to assign, <argument> is the target.
+\<command\> is the kind of Exception you want to assign, \<argument\> is the target.
 
 #### Available commands (kinds of Exceptions)
 
