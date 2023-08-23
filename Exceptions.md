@@ -101,7 +101,7 @@ Quest types are assigned by Blizzard. This can be a problem, as we know that the
 
 - `/aqt a ata` assigns the _Always Track_ Exception (`a`) to the "Aiding the Accord" quest group (`ata`).
 - `/aqt n dung` assigns the _Never Track_ Exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
-- `/aqt i dr` assign the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
+- `/aqt i dr` assigns the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
 
 ## Displaying a list of exceptions
 
