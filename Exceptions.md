@@ -14,7 +14,7 @@ Furthermore, exceptions allow you to assign _different kinds_ of treatment to di
 
 --> **A fully-fledged Exceptions system will be available in v4.** <--
 
-## Available already in v3
+# Available already in v3
 
 In version 3 of AQT you can ignore instance (dungeon and raid) quests.
 
@@ -25,9 +25,9 @@ This is an account-wide setting.
 - "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).
 - Once the type Exceptions are fully implemented (probably with v4.1), this command will be deprecated. Use regular type Exceptions instead. (Description see below.)
 
-## Exception system in v4 (WiP)
+# Exception system in v4 (WiP)
 
-### Kinds of Exceptions [v4.0]
+## Kinds of Exceptions [v4.0]
 
 Besides the normal treatment (track quest when we are in the quest's zone), the Exceptions system allows for 3 kinds of special treatment:
 
@@ -38,9 +38,9 @@ Besides the normal treatment (track quest when we are in the quest's zone), the 
 - Never track the quest.
   - If you manually track the quest, AQT will untrack it at the next zone change.
 
-### Ways to assign Exceptions
+## Ways to assign Exceptions
 
-#### Via modifier keys [v4.0]
+### Via modifier keys [v4.0]
 
 AQT hooks into the function that is called when you…
 
@@ -56,20 +56,20 @@ By holding down additional modifier keys while doing this, you can assign an exc
 
 These modifiers are _in addition to the Shift key,_ which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
 
-#### Assign via slash command [v4.1]
+### Assign via slash command [v4.1]
 
 The slash command has this syntax:
 
 `/aqt <command> <argument>`
 
-##### Available commands
+#### Available commands
 
 - `a`: Always track
 - `n`: Never track
 - `i`: Ignore
 - `r`: Remove Exception
 
-##### Allowed arguments
+#### Allowed arguments
 
 - A named _group of quest IDs._ [v4.1] This can be…
   - variants of the "same" quest (e.g. "Aiding the Accord", "Replenish the Reservoir")
@@ -77,7 +77,7 @@ The slash command has this syntax:
 - Quests of a _specific type_ [v4.1]
 - Any single quest ID [probably in v4.2]
 
-Named groups of quest IDs:
+##### Named groups of quest IDs:
 
 - `ata`: "Aiding the Accord" quest IDs (currently 10 IDs)
 - `awa`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
@@ -85,7 +85,25 @@ Named groups of quest IDs:
 - `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
 - `car`: "Catch and Release" quest IDs (6)
 
-### Displaying a list of exceptions
+Adding such a quest group to Exceptions is just a shortcut for adding each contained quest ID individually. So you can for example add the `dr` group and later remove 2 of the 8 quest IDs. AQT will then not re-complete the group by itself, it will just leave it as it is. This is intentional behavior.
+
+##### Quest types:
+
+- `dung`: type 81 (Dungeon quests)
+- `raid`: type 62 (Raid quests)
+- `prof`: type 267 (Profession quests)
+- `pet`: type 102 (Pet Battle quests)
+- `pvp`: type 255 (PvP quests)
+
+Quest types are assigned by Blizzard. This can be a problem, as we know that the Blizz guys aren't the brightest when it comes to categorizing things (see item types!). That being said, it seems types 62, 81, and 102 are fairly consistently assigned. This seems to be also true for type 267 in Dragonflight, I haven't checked it with older expansion's profession quests. I haven't tested type 255 at all, as I don't do much PvP.
+
+#### Some examples
+
+- `/aqt a ata` assigns the _Always Track_ Exception (`a`) to the "Aiding the Accord" quest group (`ata`).
+- `/aqt n dung` assigns the _Never Track_ Exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
+- `/aqt i dr` assign the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
+
+## Displaying a list of exceptions
 
 You can print a list of all assigned exceptions with `x`.
 
