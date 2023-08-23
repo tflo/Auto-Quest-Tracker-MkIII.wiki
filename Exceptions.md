@@ -23,12 +23,13 @@ The command for this is `instances` or `in`.
 This is an account-wide setting.
 - Enable this to keep the quest tracker free of dungeon quest spam. (Technically, instance quests are on a specific map and have map POIs like any other quest. However, from a player's point of view, these quests aren't tied to a specific zone in the same way as normal quests, as in most cases you enter dungeons via LFG, which is location-neutral.)
 - "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).
+- Once the type Exceptions are fully implemented (probably with v4.1), this command will be deprecated. Use regular type Exceptions instead. (Description see below.)
 
-## Exception system in v4 (upcoming)
+## Exception system in v4 (WiP)
 
-### Kinds of exceptions [v4 beta]
+### Kinds of Exceptions [v4.0]
 
-There are 3 kinds of special treatment:
+Besides the normal treatment (track quest when we are in the quest's zone), the Exceptions system allows for 3 kinds of special treatment:
 
 - Ignore the quest.
   - As if AQT was disabled for that quest.
@@ -37,9 +38,9 @@ There are 3 kinds of special treatment:
 - Never track the quest.
   - If you manually track the quest, AQT will untrack it at the next zone change.
 
-### Ways to assign exceptions
+### Ways to assign Exceptions
 
-#### Via modifier keys [v4 beta]
+#### Via modifier keys [v4.0]
 
 AQT hooks into the function that is called when you…
 
@@ -53,20 +54,36 @@ By holding down additional modifier keys while doing this, you can assign an exc
 | macOS   | Cmd-Option  | Option   | Cmd          | Ctrl             |
 | Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
 
-These modifiers are in addition to the Shift key, which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
+These modifiers are _in addition to the Shift key,_ which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
 
-#### Assign to quest ID(s) via slash command
+#### Assign via slash command [v4.1]
 
-- [comes later in v4]
+The slash command has this syntax:
 
+`/aqt <command> <argument>`
 
-#### Assign to quest type(s) or groups via slash command
+##### Available commands
 
-- [comes later in v4] This will allow you to assign an Exception to…
-  - quests of a specific type (e.g. Pet Battle quests (type 102) or Dungeon quests (type 81)
-  - to a group of quest IDs that are variants of the "same" quest (e.g. "Aiding the Accord")
+- `a`: Always track
+- `n`: Never track
+- `i`: Ignore
+- `r`: Remove Exception
 
-- As this is not yet implemented, the legacy method from AQT v3 that allows to ignore all Instance (i.e. Dungeon & Raid) quests is still active (use `/aqt in` to toggle).
+##### Allowed arguments
+
+- A named _group of quest IDs._ [v4.1] This can be…
+  - variants of the "same" quest (e.g. "Aiding the Accord", "Replenish the Reservoir")
+  - quests that are somewhat similar or have a thing in common (e.g Dragonriding race quests like "Waking Shores Tour" and friends)
+- Quests of a _specific type_ [v4.1]
+- Any single quest ID [probably in v4.2]
+
+Named groups of quest IDs:
+
+- `ata`: "Aiding the Accord" quest IDs (currently 10 IDs)
+- `awa`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
+- `dr`: Dragonriding race quests (8 quest IDs, e.g. "The Waking Shores Tour", "The Waking Shores Advanced Tour")
+- `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
+- `car`: "Catch and Release" quest IDs (6)
 
 ### Displaying a list of exceptions
 
