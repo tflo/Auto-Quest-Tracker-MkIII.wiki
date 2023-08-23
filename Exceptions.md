@@ -38,6 +38,10 @@ Besides the normal treatment (track quest when we are in the quest's zone), the 
 - Never track the quest.
   - If you manually track the quest, AQT will untrack it at the next zone change.
 
+Basically, _Never Track_ and _Always Track_ can also be achieved with _Ignore_: If you have set a quest to be ignored, and then remove it from the tracker, it will never come back automatically. If you have set a quest to be ignored, and then manually add it to the tracker, it will stay there.
+
+The advantage of _Never Track_ and _Always Track_ is that the behavior becomes active on all your toons without the need to manually add or remove a quest from the tracker.
+
 ## Ways to assign Exceptions
 
 ### Via modifier keys [v4.0]
@@ -55,6 +59,8 @@ By holding down additional modifier keys while doing this, you can assign an exc
 | Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
 
 These modifiers are _in addition to the Shift key,_ which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
+
+Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, then it will be instantly removed due to the Shift key).
 
 ### Assign via slash command [v4.1]
 
