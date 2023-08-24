@@ -29,7 +29,7 @@ Unsorted things that are planned or in work:
 
 ### Future:
 
-- [ ] Properly colorize the exceptions report
+- [ ] Properly colorize and format the Exceptions report
 
 ### Someday:
 
