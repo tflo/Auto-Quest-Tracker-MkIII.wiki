@@ -35,5 +35,5 @@ This will be extended to contain info about available Exceptions, and available 
 
 ---
 
-[^1]: Currently, it shows only if instance quests are ignored, as the new Exceptions system in v4 is not yet completely implemented.
+[^1]: Currently, it shows only if instance quests are ignored, as the new Exceptions system of v4 is not yet completely implemented.
 
