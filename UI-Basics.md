@@ -31,6 +31,8 @@ Toggles the printing of a message after login/reload. This is not a silly messag
 
 Prints the help text with all available commands. The new commands of v4 are not yet included.
 
+This will be extended to contain info about available Exceptions, and available quest ID groups and quest types you can assign the Exceptions to. For the moment, please refer to the [Exceptions section](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Exceptions) of this wiki.
+
 ---
 
 [^1]: Currently, it shows only if instance quests are ignored, as the new Exceptions system in v4 is not yet completely implemented.
