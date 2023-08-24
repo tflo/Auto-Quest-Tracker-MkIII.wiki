@@ -103,7 +103,7 @@ These groups are nothing more than _predefined sets of quest IDs,_ and assigning
 - `pet`: type 102 (Pet Battle quests)
 - `pvp`: type 255 (PvP quests)
 
-Quest types are assigned by Blizzard. This can be a problem, as we know that the Blizz guys aren't the brightest when it comes to categorizing things (see item types!). That being said, it seems types 62, 81, and 102 are fairly consistently assigned. This seems to be also true for type 267 in Dragonflight, but I haven't checked it with older expansion's profession quests. I haven't tested type 255 at all, as I don't do much PvP.
+Quest types are assigned to quests by Blizzard. This can be a problem, as we know that the Blizz guys aren't the brightest when it comes to categorizing things (see item types!). That being said, it seems types 62, 81, and 102 are fairly consistently assigned. This seems to be also true for type 267 in Dragonflight, but I haven't checked it with older expansion's profession quests. I haven't tested type 255 at all, as I don't do much PvP.
 
 #### Some examples
 
