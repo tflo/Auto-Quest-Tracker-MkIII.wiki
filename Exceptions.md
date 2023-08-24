@@ -93,7 +93,7 @@ The slash command has this syntax:
 - `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
 - `car`: "Catch and Release" quest IDs (6)
 
-Adding such a quest group to Exceptions is just a shortcut for adding each contained quest ID individually. So you can for example add the `dr` group and later remove 2 of the 8 quest IDs. AQT will then not re-complete the group by itself, it will just leave it as it is. This is intentional behavior.
+These groups are nothing more than _predefined sets of quest IDs,_ and assigning an Exception to a group is exactly the same as assigning it to each quest ID within it, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the Exception via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
 
 ##### Quest types:
 
@@ -103,7 +103,7 @@ Adding such a quest group to Exceptions is just a shortcut for adding each conta
 - `pet`: type 102 (Pet Battle quests)
 - `pvp`: type 255 (PvP quests)
 
-Quest types are assigned by Blizzard. This can be a problem, as we know that the Blizz guys aren't the brightest when it comes to categorizing things (see item types!). That being said, it seems types 62, 81, and 102 are fairly consistently assigned. This seems to be also true for type 267 in Dragonflight, I haven't checked it with older expansion's profession quests. I haven't tested type 255 at all, as I don't do much PvP.
+Quest types are assigned by Blizzard. This can be a problem, as we know that the Blizz guys aren't the brightest when it comes to categorizing things (see item types!). That being said, it seems types 62, 81, and 102 are fairly consistently assigned. This seems to be also true for type 267 in Dragonflight, but I haven't checked it with older expansion's profession quests. I haven't tested type 255 at all, as I don't do much PvP.
 
 #### Some examples
 
@@ -111,7 +111,7 @@ Quest types are assigned by Blizzard. This can be a problem, as we know that the
 - `/aqt n dung` assigns the _Never Track_ Exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
 - `/aqt i dr` assigns the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
 
-Try to avoid assigning different kinds of Exception to the same quest! For example, if you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different Exception to a specific dungeon quest (e.g. via modifier-click), then AQT's behavior is undefined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
+It is possible to assign different Exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different Exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting Exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
 
 ## Displaying a list of exceptions
 
