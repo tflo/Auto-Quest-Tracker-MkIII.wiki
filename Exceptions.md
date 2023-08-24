@@ -95,6 +95,8 @@ The slash command has this syntax:
 
 These groups are nothing more than _predefined sets of quest IDs,_ and assigning an Exception to a group is exactly the same as assigning it to each quest ID within it, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the Exception via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
 
+The currently available groups are a "starter set" and it is likely that I will add more groups in the future. Feel free to make suggestions in the [Issues](https://github.com/tflo/Auto-Quest-Tracker-MkIII/issues) or [Discussions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/discussions)!
+
 ##### Quest types:
 
 - `dung`: type 81 (Dungeon quests)
