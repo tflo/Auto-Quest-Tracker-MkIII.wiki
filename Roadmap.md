@@ -33,4 +33,4 @@ Unsorted things that are planned or in work:
 
 ### Someday:
 
-- [ ] Exceptions by quest headers
+- [ ] \<placeholder\>
