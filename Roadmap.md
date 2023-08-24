@@ -1,6 +1,6 @@
 Unsorted things that are planned or in work:
 
-### Done:
+### Recently done:
 
 - [x] Add quest frequency (daily, weekly) to quest list (`q`)
 - [x] Add even more (useful) info to quest list (`q`)
