@@ -24,7 +24,7 @@ Unsorted things that are planned or in work:
   - [x] Quest type exceptions via slash command (Dungeon, Raid, Profession, PvP, Pet Battle)
   - [x] Quest group exception presets (e.g. "AtA" group that contains all quest IDs of the "Aiding the Accord" weeklies)
   - [ ] Proper help text for all the new exceptions slash commands …sigh
-- [ ] Add the possibility to dynamically assign Exceptions to all members of a quest header
+- [x] Add the possibility to dynamically assign Exceptions to all members of a quest header
 - [ ] _Maybe_ add the possibility to assign Exceptions to all weeklies/dailies by frequency tag (is this useful?).
 
 ### Future:
