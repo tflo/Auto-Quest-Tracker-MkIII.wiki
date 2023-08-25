@@ -136,6 +136,8 @@ This will apply the _Always Track_ exception (`a`) to all quests that are (now o
 
 This will apply the _Ignore_ exception (`i`) to all quests that are (now or in the future) listed below the "Borean Tundra" header.
 
+If you have misspelled a header, just use `r` to remove it: `/aqt r h Turnamment`.
+
 In Dragonflight, most or all of the quests under the "Profession" header are also all quests of type "267". In this or similar cases, avoid assigning an exception by type and an exception by header at the same time.
 
 
