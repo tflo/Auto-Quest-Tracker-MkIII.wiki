@@ -136,9 +136,8 @@ This will apply the _Always Track_ exception (`a`) to all quests that are (now o
 
 This will apply the _Ignore_ exception (`i`) to all quests that are (now or in the future) listed below the "Borean Tundra" header.
 
-In Dragonflight, most or all quests under the "Profession" header are also all quests of type "267". In this, or similar, cases, avoid to assign both an exception by type and an exception by header.
+In Dragonflight, most or all of the quests under the "Profession" header are also all quests of type "267". In this or similar cases, avoid assigning an exception by type and an exception by header at the same time.
 
-Both things (quest types and quest headers) are assigned by Blizzard, so I guess the inconsistency is inherent in both.
 
 ## Displaying a list of exceptions
 
