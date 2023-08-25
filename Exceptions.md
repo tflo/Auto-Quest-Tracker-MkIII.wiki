@@ -124,7 +124,7 @@ So to avoid accidental entries due to misspelled type or group names, you need t
 
 Quest headers are the gray, collapsable "group names" you see in your quest log:
 
-
+<img width="319" alt="WoWScrnShot_082523_215118 copy" src="https://github.com/tflo/Auto-Quest-Tracker-MkIII/assets/1410282/f9232ba4-ad16-4242-8c1c-3088fafa163e">
 
 So, to enter a header from the image, you would for example type:
 
