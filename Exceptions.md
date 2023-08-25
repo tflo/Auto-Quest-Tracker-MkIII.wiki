@@ -12,7 +12,7 @@ The principal differences are:
 
 Furthermore, exceptions allow you to assign _different kinds_ of treatment to different quests.
 
---> **A fully-fledged Exceptions system will be available in v4.** <--
+--> **A fully-fledged exceptions system will be available in v4.** <--
 
 # Available already in v3
 
@@ -23,13 +23,13 @@ The command for this is `instances` or `in`.
 This is an account-wide setting.
 - Enable this to keep the quest tracker free of dungeon quest spam. (Technically, instance quests are on a specific map and have map POIs like any other quest. However, from a player's point of view, these quests aren't tied to a specific zone in the same way as normal quests, as in most cases you enter dungeons via LFG, which is location-neutral.)
 - "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).
-- Once the type Exceptions are fully implemented (probably with v4.1), this command will be deprecated. Use regular type Exceptions instead. (Description see below.)
+- Once the exceptions by quest type are fully implemented (probably with v4.1), this command will be deprecated. Use regular exceptions by type instead. (Description see below.)
 
 # Exception system in v4 (WiP)
 
-## Kinds of Exceptions [v4.0]
+## Kinds of exceptions [v4.0]
 
-Besides the normal treatment (track quest when we are in the quest's zone), the Exceptions system allows for 3 kinds of special treatment:
+Besides the normal treatment (track quest when we are in the quest's zone), the exceptions system allows for 3 kinds of special treatment:
 
 - Ignore the quest.
   - As if AQT was disabled for that quest.
@@ -42,7 +42,7 @@ Basically, _Never Track_ and _Always Track_ can also be achieved with _Ignore_: 
 
 The advantage of _Never Track_ and _Always Track_ is that the behavior becomes active on all your toons without the need to manually add or remove a quest from the tracker.
 
-## Ways to assign Exceptions
+## Ways to assign exceptions
 
 ### Via modifier keys [v4.0]
 
@@ -68,14 +68,14 @@ The slash command has this syntax:
 
 `/aqt <command> <argument>`
 
-\<command\> is the kind of Exception you want to assign, \<argument\> is the target.
+\<command\> is the kind of exception you want to assign, \<argument\> is the target.
 
-#### Available commands (kinds of Exceptions)
+#### Available commands (kinds of exceptions)
 
 - `a`: Always track
 - `n`: Never track
 - `i`: Ignore
-- `r`: Remove Exception
+- `r`: Remove exception
 
 #### Allowed arguments (targets)
 
@@ -83,9 +83,10 @@ The slash command has this syntax:
   - variants of the "same" quest (e.g. "Aiding the Accord", "Replenish the Reservoir")
   - quests that are somewhat similar or have a thing in common (e.g Dragonriding race quests like "Waking Shores Tour" and friends)
 - Quests of a _specific type_ [v4.1]
-- Any single quest ID [probably in v4.2]
+- Quest _headers_ (this is a special thing and needs an additional argument `h`, explained further below). [v4.2]
+- Any single quest ID [probably in v4.3 or later]
 
-##### Named groups of quest IDs:
+##### Named groups of quest IDs
 
 - `ata`: "Aiding the Accord" quest IDs (currently 10 IDs)
 - `awa`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
@@ -93,11 +94,11 @@ The slash command has this syntax:
 - `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
 - `car`: "Catch and Release" quest IDs (6)
 
-These groups are nothing more than _predefined sets of quest IDs,_ and assigning an Exception to a group is exactly the same as assigning it to each quest ID within it, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the Exception via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
+These groups are nothing more than _predefined sets of quest IDs,_ and assigning an exception to a group is exactly the same as assigning it to each quest ID within it, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the exception via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
 
 The currently available groups are a "starter set" and it is likely that I will add more groups in the future. Feel free to make suggestions in the [Issues](https://github.com/tflo/Auto-Quest-Tracker-MkIII/issues) or [Discussions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/discussions)!
 
-##### Quest types:
+##### Quest types
 
 - `dung`: type 81 (Dungeon quests)
 - `raid`: type 62 (Raid quests)
@@ -109,11 +110,35 @@ Quest types are assigned to quests by Blizzard. This can be a problem, as we kno
 
 #### Some examples
 
-- `/aqt a ata` assigns the _Always Track_ Exception (`a`) to the "Aiding the Accord" quest group (`ata`).
-- `/aqt n dung` assigns the _Never Track_ Exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
-- `/aqt i dr` assigns the _Ignore_ Exception (`i`) to all Dragonriding race quests (`dr`).
+- `/aqt a ata` assigns the _Always Track_ exception (`a`) to the "Aiding the Accord" quest group (`ata`).
+- `/aqt n dung` assigns the _Never Track_ exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
+- `/aqt i dr` assigns the _Ignore_ exception (`i`) to all Dragonriding race quests (`dr`).
 
-It is possible to assign different Exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different Exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting Exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
+It is possible to assign different exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
+
+#### Special case: Quest headers
+
+This is a bit special because there are no predefined arguments you can enter, i.e. it accepts any text you enter (including typos!). 
+
+So to avoid accidental entries due to misspelled type or group names, you need to add the `h` flag after the exception command. This tells AQT to accept all subsequent text exactly as entered, including spaces, and treat it as an arbitrary quest header string.
+
+Quest headers are the gray, collapsable "group names" you see in your quest log:
+
+
+
+So, to enter a header from the image, you would for example type:
+
+`/aqt a h Tournament`
+
+This will apply the _Always Track_ exception (`a`) to all quests that are (now or in the future) listed below the "Tournament" header.
+
+`/aqt i h Borean Tundra`
+
+This will apply the _Ignore_ exception (`i`) to all quests that are (now or in the future) listed below the "Borean Tundra" header.
+
+In Dragonflight, most or all quests under the "Profession" header are also all quests of type "267". In this, or similar, cases, avoid to assign both an exception by type and an exception by header.
+
+Both things (quest types and quest headers) are assigned by Blizzard, so I guess the inconsistency is inherent in both.
 
 ## Displaying a list of exceptions
 
@@ -140,9 +165,9 @@ See the [modifier keys table](https://github.com/tflo/Auto-Quest-Tracker-MkIII/w
 
 ### Via slash command [v4.1]
 
-The command to remove an Exception is `r`. The syntax is the same as described above, e.g. `/aqt r dung`.
+The command to remove an exception is `r`. The syntax is the same as described above, e.g. `/aqt r dung`.
 
-### Mass-clearing Exceptions [v4.0]
+### Mass-clearing exceptions [v4.0]
 
 Use these commands to mass-clear assigned exceptions:
 
@@ -150,4 +175,4 @@ Use these commands to mass-clear assigned exceptions:
 - `exceptionscleartype` or `xcleart` removes all exceptions assigned to quest types.
 - `exceptionsclearall` or `xclearall` removes all exceptions.
 
-Example: `/aqt xcleart` wipes the table where the Exceptions assigned to quest types are stored.
+Example: `/aqt xcleart` wipes the table where the exceptions assigned to quest types are stored.
