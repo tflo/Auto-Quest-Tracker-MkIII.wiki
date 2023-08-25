@@ -138,7 +138,13 @@ This will apply the _Ignore_ exception (`i`) to all quests that are (now or in t
 
 If you have misspelled a header, just use `r` to remove it: `/aqt r h Turnamment`.
 
-In Dragonflight, most or all of the quests under the "Profession" header are also all quests of type "267". In this or similar cases, avoid assigning an exception by type and an exception by header at the same time.
+The "Tournament Quest" header is a very good example of **the usefulness of header exceptions**:
+
+When you move through the subzones of Icecrown, AQT would normally untrack the Tournament quests that are not in Icecrown, and vice versa when you leave Icecrown. You could manually "fix" them in the tracker, either by manually re-tracking them, or by modifier-clicking to always track each of the quests. You would need to repeat the first method every day, and the second once for each different quest.
+
+Adding the "Tournament" header to your Always Track exceptions solves this problem once and for all – and for all toons.
+
+_Note:_ In Dragonflight, most or all of the quests under the "Profession" header are also all quests of type "267". In this or similar cases, avoid assigning an exception by type and an exception by header at the same time.
 
 
 ## Displaying the list of active exceptions
