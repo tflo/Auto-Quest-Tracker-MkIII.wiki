@@ -130,11 +130,11 @@ So, to enter a header from the image, you would for example type:
 
 `/aqt a h Tournament`
 
-This will apply the _Always Track_ exception (`a`) to all quests that are (now or in the future) listed below the "Tournament" header.
+This will apply the _Always Track_ exception (`a`) to all quests listed (now or in the future) under the "Tournament" header.
 
 `/aqt i h Borean Tundra`
 
-This will apply the _Ignore_ exception (`i`) to all quests that are (now or in the future) listed below the "Borean Tundra" header.
+This will apply the _Ignore_ exception (`i`) to all quests listed (now or in the future) under the "Borean Tundra" header.
 
 If you have misspelled a header, just use `r` to remove it: `/aqt r h Turnamment`.
 
