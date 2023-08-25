@@ -148,13 +148,29 @@ This will show you the quest titles, quest IDs, and the kind of exception. You s
 ```text
 /aqt x -->
 
-Auto Quest Tracker: List of quest exceptions:
-The Waking Shores Tour (72481): Ignored
-The Waking Shores Advanced Tour (72482): Ignored
-Storm Surge (72686): Always tracked
-A Worthy Ally: Loamm Niffen (75665): Always tracked
-Auto Quest Tracker: You have no quest type exceptions.
-```
+Auto Quest Tracker: Active exceptions by quest ID:
+Aiding the Accord: Researchers Under Fire (75860): Always Tracked
+Aiding the Accord: The Hunt is On (72373): Always Tracked
+Aiding the Accord: The Isles Call (72375): Always Tracked
+Aiding the Accord: Sniffenseeking (75859): Always Tracked
+Aiding the Accord: Time Rift (77254): Always Tracked
+Aiding the Accord: Suffusion Camp (75861): Always Tracked
+Aiding the Accord (70750): Always Tracked
+Aiding the Accord: Dragonbane Keep (72374): Always Tracked
+Aiding the Accord: Zskera Vaults (75259): Always Tracked
+Aiding the Accord: A Feast For All (72068): Always Tracked
+A Worthy Ally: Loamm Niffen (75665): Always Tracked
+Spoiling For A Fight (58454): Never Tracked
+Eggs in Abundance (72664): Never Tracked
+Replenish the Reservoir (61981): Always Tracked
+Replenish the Reservoir (61982): Always Tracked
+Replenish the Reservoir (61983): Always Tracked
+Replenish the Reservoir (61984): Always Tracked
+Storm Surge (72686): Always Tracked
+Auto Quest Tracker: Active exceptions by quest TYPE:
+267 (Profession Quests): Always Tracked
+Auto Quest Tracker: Active exceptions by quest HEADER:
+"Tournament": Always Tracked```
 
 ## Removing exceptions
 
