@@ -141,9 +141,9 @@ If you have misspelled a header, just use `r` to remove it: `/aqt r h Turnamment
 In Dragonflight, most or all of the quests under the "Profession" header are also all quests of type "267". In this or similar cases, avoid assigning an exception by type and an exception by header at the same time.
 
 
-## Displaying a list of exceptions
+## Displaying the list of active exceptions
 
-You can print a list of all assigned exceptions with `x`.
+You can print a report of all assigned exceptions with `x`.
 
 This will show you the quest titles, quest IDs, and the kind of exception. You should see something like this (example):
 
