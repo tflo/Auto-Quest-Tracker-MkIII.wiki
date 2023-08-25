@@ -170,7 +170,8 @@ Storm Surge (72686): Always Tracked
 Auto Quest Tracker: Active exceptions by quest TYPE:
 267 (Profession Quests): Always Tracked
 Auto Quest Tracker: Active exceptions by quest HEADER:
-"Tournament": Always Tracked```
+"Tournament": Always Tracked
+```
 
 ## Removing exceptions
 
