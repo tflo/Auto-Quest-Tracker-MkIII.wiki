@@ -116,7 +116,7 @@ Quest types are assigned to quests by Blizzard. This can be a problem, as we kno
 
 It is possible to assign different exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
 
-#### Special case: Quest headers
+#### Special case: Quest headers [v4.2]
 
 This is a bit special because there are no predefined arguments you can enter, i.e. it accepts any text you enter (including typos!). 
 
@@ -189,6 +189,7 @@ Use these commands to mass-clear assigned exceptions:
 
 - `exceptionsclearid` or `xcleari` removes all exceptions assigned to quest IDs.
 - `exceptionscleartype` or `xcleart` removes all exceptions assigned to quest types.
-- `exceptionsclearall` or `xclearall` removes all exceptions.
+- `exceptionsclearheader` or `xclearh` removes all exceptions assigned to quest headers.
+- `exceptionsclearall` or `xclearall` removes _all_ exceptions.
 
 Example: `/aqt xcleart` wipes the table where the exceptions assigned to quest types are stored.
