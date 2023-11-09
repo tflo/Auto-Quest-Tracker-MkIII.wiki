@@ -111,7 +111,7 @@ Quest types are assigned to quests by Blizzard. This can be a problem, as we kno
 #### Some examples
 
 - `/aqt a ata` assigns the _Always Track_ exception (`a`) to the "Aiding the Accord" quest group (`ata`).
-- `/aqt n dung` assigns the _Never Track_ exception (`n`) to all quests of type 62 "Dungeon" (`dung`).
+- `/aqt n dung` assigns the _Never Track_ exception (`n`) to all quests of type 81 "Dungeon" (`dung`).
 - `/aqt i dr` assigns the _Ignore_ exception (`i`) to all Dragonriding race quests (`dr`).
 
 It is possible to assign different exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
