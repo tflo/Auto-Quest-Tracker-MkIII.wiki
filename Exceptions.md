@@ -88,7 +88,7 @@ The slash command has this syntax:
 
 ##### Named groups of quest IDs
 
-- `ata`: "Aiding the Accord" quest IDs (currently 10 IDs)
+- `ata`: "Aiding the Accord" quest IDs (currently 12 quest IDs)
 - `awaln`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
 - `awadw`: "A Worthy Ally: Dream Wardens" (this is just a single quest)
 - `awa`: "A Worthy Ally (2 quests: Loamm Niffen & Dream Wardens)
