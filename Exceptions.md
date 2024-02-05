@@ -12,7 +12,7 @@ The principal differences are:
 
 Furthermore, exceptions allow you to assign _different kinds_ of treatment to different quests.
 
-**A fully-fledged exceptions system ~~will be~~ is available in v4.**
+**A fully-fledged exceptions system ~~will be~~ *is* available in v4.**
 
 ~~# Available in v3~~
 
