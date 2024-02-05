@@ -12,22 +12,22 @@ The principal differences are:
 
 Furthermore, exceptions allow you to assign _different kinds_ of treatment to different quests.
 
---> **A fully-fledged exceptions system will be available in v4.** <--
+**A fully-fledged exceptions system ~~will be~~ is available in v4.**
 
-# Available already in v3
+~~# Available in v3~~
 
-In version 3 of AQT you can ignore instance (dungeon and raid) quests.
+~~In version 3 of AQT you can ignore instance (dungeon and raid) quests.~~
 
-The command for this is `instances` or `in`.
+~~The command for this is `instances` or `in`.~~
 
-This is an account-wide setting.
-- Enable this to keep the quest tracker free of dungeon quest spam. (Technically, instance quests are on a specific map and have map POIs like any other quest. However, from a player's point of view, these quests aren't tied to a specific zone in the same way as normal quests, as in most cases you enter dungeons via LFG, which is location-neutral.)
-- "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).
-- Once the exceptions by quest type are fully implemented (probably with v4.1), this command will be deprecated. Use regular exceptions by type instead. (Description see below.)
+~~This is an account-wide setting.~~
+~~- Enable this to keep the quest tracker free of dungeon quest spam. (Technically, instance quests are on a specific map and have map POIs like any other quest. However, from a player's point of view, these quests aren't tied to a specific zone in the same way as normal quests, as in most cases you enter dungeons via LFG, which is location-neutral.)~~
+~~- "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).~~
+~~- Once the exceptions by quest type are fully implemented (probably with v4.1), this command will be deprecated. Use regular exceptions by type instead. (Description see below.)~~
 
-# Exception system in v4 (WiP)
+# Exception system in v4
 
-## Kinds of exceptions [v4.0]
+## Kinds of exceptions
 
 Besides the normal treatment (track quest when we are in the quest's zone), the exceptions system allows for 3 kinds of special treatment:
 
@@ -44,7 +44,7 @@ The advantage of _Never Track_ and _Always Track_ is that the behavior becomes a
 
 ## Ways to assign exceptions
 
-### Via modifier keys [v4.0]
+### Via modifier keys
 
 AQT hooks into the function that is called when you…
 
@@ -62,7 +62,7 @@ These modifiers are _in addition to the Shift key,_ which is needed to trigger t
 
 Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, it will be instantly removed due to the Shift key).
 
-### Assign via slash command [v4.1]
+### Assign via slash command
 
 The slash command has this syntax:
 
@@ -118,7 +118,7 @@ Quest types are assigned to quests by Blizzard. This can be a problem, as we kno
 
 It is possible to assign different exceptions to the same quest: For example, you have set type 62 "Dungeon quests" to Always Track (`/aqt a dung`) and then you assign a different exception to a specific dungeon quest (e.g. via modified-click). Nothing bad will happen in this case, but we do not recommend to do this, because AQT's behavior with contradicting exceptions is not really defined. (Currently, the precedence is Ignored > Always Track > Never Track, but this may change with future modifications.)
 
-#### Special case: Quest headers [v4.2]
+#### Special case: Quest headers
 
 This is a bit special because there are no predefined arguments you can enter, i.e. it accepts any text you enter (including typos!). 
 
@@ -185,15 +185,15 @@ Auto Quest Tracker: Active exceptions by quest HEADER:
 
 ## Removing exceptions
 
-### Via modifier keys [v4.0]
+### Via modifier keys
 
 See the [modifier keys table](https://github.com/tflo/Auto-Quest-Tracker-MkIII/wiki/Exceptions#via-modifier-keys-v40) above.
 
-### Via slash command [v4.1]
+### Via slash command
 
 The command to remove an exception is `r`. The syntax is the same as described above, e.g. `/aqt r dung`.
 
-### Mass-clearing exceptions [v4.0]
+### Mass-clearing exceptions
 
 Use these commands to mass-clear assigned exceptions:
 
