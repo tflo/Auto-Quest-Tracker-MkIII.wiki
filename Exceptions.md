@@ -84,7 +84,6 @@ The slash command has this syntax:
   - quests that are somewhat similar or have a thing in common (e.g Dragonriding race quests like "Waking Shores Tour" and friends)
 - Quests of a _specific type_
 - Quest _headers_ (this is a special thing and needs an additional argument `h`, explained further below).
-- Any single quest ID [probably in v4.3 or later]
 
 ##### Named groups of quest IDs
 
