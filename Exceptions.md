@@ -79,16 +79,17 @@ The slash command has this syntax:
 
 #### Allowed arguments (targets)
 
-- A named _group of quest IDs._ [v4.1] This can be…
+- A named _group of quest IDs._ This can be…
   - variants of the "same" quest (e.g. "Aiding the Accord", "Replenish the Reservoir")
   - quests that are somewhat similar or have a thing in common (e.g Dragonriding race quests like "Waking Shores Tour" and friends)
-- Quests of a _specific type_ [v4.1]
-- Quest _headers_ (this is a special thing and needs an additional argument `h`, explained further below). [v4.2]
+- Quests of a _specific type_
+- Quest _headers_ (this is a special thing and needs an additional argument `h`, explained further below).
 - Any single quest ID [probably in v4.3 or later]
 
 ##### Named groups of quest IDs
 
-- `ata`: "Aiding the Accord" quest IDs (currently 12 quest IDs)
+- `ata`: "Aiding the Accord" quest IDs (currently 12 quest IDs); legacy
+- `lh`: "Last Hurrah" quest IDs (currently 3 quest IDs)
 - `awaln`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
 - `awadw`: "A Worthy Ally: Dream Wardens" (this is just a single quest)
 - `awa`: "A Worthy Ally (2 quests: Loamm Niffen & Dream Wardens)
