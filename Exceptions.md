@@ -29,14 +29,16 @@ Furthermore, exceptions allow you to assign _different kinds_ of treatment to di
 
 ## Kinds of exceptions
 
-Besides the normal treatment (track quest when we are in the quest's zone), the exceptions system allows for 3 kinds of special treatment:
+AQT's default quest handling is "track the quest when we are in the quest's zone". You can change this by assigning an exception to an individual quest or a quest group. There are 3 types of exceptions:
 
-- Ignore the quest.
-  - As if AQT was disabled for that quest.
-- Track the quest always and everywhere.
-  - If you manually untrack the quest, AQT will re-track it at the next zone change.
-- Never track the quest.
-  - If you manually track the quest, AQT will untrack it at the next zone change.
+- **Ignore:**
+  - The quest will behave as if AQT wasn't loaded for that quest.
+- Always Track:
+  - The quest will always be in the quest tracker, from the moment you pick it up until completion. Even if you remove it manually, AQT will track it again the next time you zone out.
+- Very useful for quests with progress that you want to keep track of wherever you are.
+- **Never Track:**
+  - The quest will be removed from the tracker at the next zone change. If you manually add it to the tracker, it will be removed.
+  - This is similar to assigning "Ignore" and then manually removing the quest from the tracker, except that you can temporarily put it in the tracker and it will automatically go away on the next zone change.
 
 Basically, _Never Track_ and _Always Track_ can also be achieved with _Ignore_: If you have set a quest to be ignored, and then remove it from the tracker, it will never come back automatically. If you have set a quest to be ignored, and then manually add it to the tracker, it will stay there.
 
