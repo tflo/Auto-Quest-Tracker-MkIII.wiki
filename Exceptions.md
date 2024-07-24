@@ -35,14 +35,16 @@ AQT's default quest handling is "track the quest when we are in the quest's zone
   - The quest will behave as if AQT wasn't loaded for that quest.
 - Always Track:
   - The quest will always be in the quest tracker, from the moment you pick it up until completion. Even if you remove it manually, AQT will track it again the next time you zone out.
-- Very useful for quests with progress that you want to keep track of wherever you are.
+  - Very useful for quests with progress that you want to keep track of wherever you are.
 - **Never Track:**
-  - The quest will be removed from the tracker at the next zone change. If you manually add it to the tracker, it will be removed.
-  - This is similar to assigning "Ignore" and then manually removing the quest from the tracker, except that you can temporarily put it in the tracker and it will automatically go away on the next zone change.
+  - The quest will immediately be removed from the tracker. If you manually add it to the tracker, it will be removed again at the next zone change.
 
 Basically, _Never Track_ and _Always Track_ can also be achieved with _Ignore_: If you have set a quest to be ignored, and then remove it from the tracker, it will never come back automatically. If you have set a quest to be ignored, and then manually add it to the tracker, it will stay there.
 
-The advantage of _Never Track_ and _Always Track_ is that the behavior becomes active on all your toons without the need to manually add or remove a quest from the tracker.
+The advantage of _Never Track_ and _Always Track_ is that…
+- The behavior will be active for all your toons, without the need to manually add or remove the quest from the tracker,
+- You can manually track/untrack the quest temporarily, and it will automatically disappear/reappear in the tracker according to its setting,
+- It protects you from the occasional Blizz quirk where a manually tracked quest mysteriously disappears from the tracker.
 
 ## Ways to assign exceptions
 
