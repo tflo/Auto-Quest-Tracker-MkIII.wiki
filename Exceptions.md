@@ -29,7 +29,7 @@ Furthermore, exceptions allow you to assign _different kinds_ of treatment to di
 
 ## Kinds of exceptions
 
-AQT's default quest handling is "track the quest when we are in the quest's zone". You can change this by assigning an exception to an individual quest or a quest group. There are 3 types of exceptions:
+AQT's default quest handling is "track the quest when we are in the quest's zone, remove it from the tracker when we leave". You can change this by assigning an exception to an individual quest or a quest group. There are 3 types of exceptions:
 
 - **Ignore:**
   - The quest will behave as if AQT wasn't loaded for that quest.
