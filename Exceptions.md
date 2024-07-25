@@ -38,10 +38,10 @@ The advantage of _Never Track_ and _Always Track_ is that…
 
 ### Via modifier keys
 
-AQT hooks into the function that is called when you…
+AQT hooks into functions that are called when you…
 
-- Shift-click a quest in the quest log (track or untrack quest)
-- Shift-click a quest in the quest tracker (untrack quest)
+- Track/untrack a quest in the QuestMapFrame (via Shift-click, checkbox or contextual menu)
+- Untrack a quest in the Quest Tracker (via Shift-click or contextual menu)
 
 By holding down additional modifier keys while doing this, you can assign an exception to the clicked quest:
 
@@ -50,11 +50,14 @@ By holding down additional modifier keys while doing this, you can assign an exc
 | macOS   | Cmd-Option  | Option   | Cmd          | Ctrl             |
 | Windows | –           | Ctrl-Alt | Alt          | Ctrl             |
 
-These modifiers are _in addition to the Shift key,_ which is needed to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS).
+These modifiers are _in addition to the Shift key,_ which is used to trigger the track/untrack. So, as an example, to _Always Track_ a quest you would Alt-Shift-click it (on Windows) or Command-Shift-click it (macOS). The Shift key is not needed if you trigger the track/untrack via checkbox or contextual menu.
 
 Don't worry when you forgot the correct modifier key; you always get a feedback of what you've done in the chat console.
 
+Note:
+
 Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, it will be instantly removed due to the Shift key).
+We *could* actively use the Shift key, but only when tracking/untracking via checkbox or contextual menu, but I think this would be confusing.
 
 ### Assign via slash command
 
