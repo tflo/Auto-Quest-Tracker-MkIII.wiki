@@ -12,20 +12,8 @@ The principal differences are:
 
 Furthermore, exceptions allow you to assign _different kinds_ of quest handling to different quests or quest groups/types.
 
-**A fully-fledged exceptions system ~~will be~~ *is* available in v4.**
 
-~~# Available in v3~~
-
-~~In version 3 of AQT you can ignore instance (dungeon and raid) quests.~~
-
-~~The command for this is `instances` or `in`.~~
-
-~~This is an account-wide setting.~~
-~~- Enable this to keep the quest tracker free of dungeon quest spam. (Technically, instance quests are on a specific map and have map POIs like any other quest. However, from a player's point of view, these quests aren't tied to a specific zone in the same way as normal quests, as in most cases you enter dungeons via LFG, which is location-neutral.)~~
-~~- "Ignore" means that instance quests will not be removed from your tracker when you enable this option, but if you remove them, they won't come back when you zone into the quest's map. (And if you put them in the tracker, they will stay there wherever you are).~~
-~~- Once the exceptions by quest type are fully implemented (probably with v4.1), this command will be deprecated. Use regular exceptions by type instead. (Description see below.)~~
-
-# Exception system in v4
+# Exception system
 
 ## Kinds of exceptions
 
