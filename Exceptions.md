@@ -57,7 +57,7 @@ Don't worry when you forgot the correct modifier key; you always get a feedback 
 Note:
 
 Since Windows has only 3 modifier keys, there is no combo for Never Track on Windows. But, as described above, the Never Track behavior can be simulated by setting the quest to Ignore and then removing it from the tracker (and when you Shift-Ctrl-Alt-click the quest in the tracker, it will be instantly removed due to the Shift key).
-We *could* actively use the Shift key, but only when tracking/untracking via checkbox or contextual menu, but I think this would be confusing.
+We *could* use the Shift key for our purpose, but only when tracking/untracking via checkbox or contextual menu, and I think this would be confusing.
 
 ### Assign via slash command
 
