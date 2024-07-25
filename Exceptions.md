@@ -1,4 +1,4 @@
-Exceptions have a somewhat similar purpose as disabling AQT: They help you handle situations where AQT's interference is not desired.
+Exceptions have a somewhat similar purpose as disabling AQT: They help you handle situations where AQT's default behavior is sub-optimal.
 
 The principal differences are: 
 
@@ -10,7 +10,7 @@ The principal differences are:
 
 
 
-Furthermore, exceptions allow you to assign _different kinds_ of treatment to different quests.
+Furthermore, exceptions allow you to assign _different kinds_ of quest handling to different quests or quest groups/types.
 
 **A fully-fledged exceptions system ~~will be~~ *is* available in v4.**
 
