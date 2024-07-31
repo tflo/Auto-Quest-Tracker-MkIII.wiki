@@ -82,18 +82,19 @@ The slash command has this syntax:
 - Quests of a _specific type_
 - Quest _headers_ (this is a special thing and needs an additional argument `h`, explained further below).
 
-##### Named groups of quest IDs
+##### Named groups of quest IDs (as of 31 July 2024)
 
-- `ata`: "Aiding the Accord" quest IDs (currently 12 quest IDs); legacy
+- `re`: "Radiant Echoes" weeklies (3 quest IDs)
 - `lh`: "Last Hurrah" quest IDs (currently 3 quest IDs)
+- `awa`: "A Worthy Ally (2 quests: Loamm Niffen & Dream Wardens)
 - `awaln`: "A Worthy Ally: Loamm Niffen" (this is just a single quest)
 - `awadw`: "A Worthy Ally: Dream Wardens" (this is just a single quest)
-- `awa`: "A Worthy Ally (2 quests: Loamm Niffen & Dream Wardens)
-- `dr`: Dragonriding race quests (9 quest IDs, e.g. "The Waking Shores Tour", "The Waking Shores Advanced Tour")
-- `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
+- `dr`: Dragonriding race quests (10 quest IDs, e.g. "The Waking Shores Tour", "The Waking Shores Advanced Tour")
 - `car`: "Catch and Release" quest IDs (6)
+- `ata`: "Aiding the Accord" quest IDs (12 quest IDs); legacy
+- `rtr`: "Replenish the Reservoir" quest IDs for the 4 covenants (Shadowlands)
 
-These groups are nothing more than _predefined sets of quest IDs,_ and assigning an exception to a group is exactly the same as assigning it to each contained quest ID individually, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the exception via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
+These groups are nothing more than _predefined sets of quest IDs,_ and assigning an exception to a group is exactly the same as assigning it to each contained quest ID individually, just less work for you. For example, you could set the `dr` group to Never Track and later remove 2 of the 8 quest IDs from the exceptions via Ctrl-Shift-click. AQT will not reassign the group itself, it will just leave it as it is. This is intentional behaviour.
 
 Feel free to make suggestions for more predefined groups in the [Issues](https://github.com/tflo/Auto-Quest-Tracker-MkIII/issues) or [Discussions](https://github.com/tflo/Auto-Quest-Tracker-MkIII/discussions)!
 
