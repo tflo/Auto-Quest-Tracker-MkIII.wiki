@@ -41,7 +41,7 @@ The advantage of _Never Track_ and _Always Track_ is that…
 AQT hooks into functions that are called when you…
 
 - Track/untrack a quest in the QuestMapFrame (via Shift-click, checkbox or contextual menu)
-- Untrack a quest in the Quest Tracker (via Shift-click or contextual menu)
+- ~~Untrack a quest in the Quest Tracker (via Shift-click or contextual menu)~~ Removed in v4.3
 
 By holding down additional modifier keys while doing this, you can assign an exception to the clicked quest:
 
