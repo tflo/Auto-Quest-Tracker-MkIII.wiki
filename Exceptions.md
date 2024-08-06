@@ -21,7 +21,7 @@ AQT's default quest handling is "track the quest when we are in the quest's zone
 
 - **Ignore:**
   - The quest will behave as if AQT wasn't loaded for that quest.
-- Always Track:
+- **Always Track:**
   - The quest will always be in the quest tracker, from the moment you pick it up until completion. Even if you remove it manually, AQT will track it again the next time you zone out.
   - Very useful for quests with progress that you want to keep track of wherever you are.
 - **Never Track:**
