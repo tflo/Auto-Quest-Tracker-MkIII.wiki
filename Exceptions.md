@@ -86,13 +86,16 @@ The slash command has this syntax:
 
 - The War Within
   - `kw`: K'aresh Warrants
+  - `ws`: The Call of the Worldsoul
+  - `lkf`: Lesser Keyflame
   - `sa`: Special Assignments
+  - `st`: The Severed Threads
   - `nf`: Nightfall dailies (Sureki and Radiant Incursion)
   - `si`: Siren Isle weeklies
 - Dragonflight
   - `ata`: Aiding the Accord
   - `awa`: A Worthy Ally
-  - `dr`: Dragonriding race quests
+  - `dr`: Dragonriding Race quests
   - `car`: Catch and Release
 - Shadowlands
   - `rtr`: Replenish the Reservoir (4 covenants)
